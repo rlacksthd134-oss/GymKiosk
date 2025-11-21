@@ -115,7 +115,7 @@ namespace ProjectKiosk
 
         private void button8_Click(object sender, EventArgs e)   //홈버튼
         {
-            //안씀
+            //안씀z z
         }
 
         private void button12_Click(object sender, EventArgs e)   //홈버튼
