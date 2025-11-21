@@ -105,6 +105,7 @@ namespace ProjectKiosk
                 form1.Show();
                 this.Close();
             }
+
             else
             {
                 // 사용자가 "아니오"를 클릭했을 때의 처리
